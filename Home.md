@@ -1,0 +1,2 @@
+Welcome to the Simple-DFT-FFT-Spectrum-Visualizer wiki!
+![](https://db3pap006files.storage.live.com/y4mo3DEytEHZaI5TfBQh54pNem9iJWYEf8sTJUOiw1lvMFrDczoV4qPG7NVP9iRk28lipE0Ji5sD4FmI2cwfJkPWnsPTRRHhU94g2H_KKETKe1HBLwnU715AEYeq_uLwa7jPs7jcS5QJs0ywu21xPF1mhGPPcADQtJDI3KaIkTCIMO3LX4PNJX-7c9tgfhiu7y2?width=1100&height=602&cropmode=none)
